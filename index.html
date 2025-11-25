@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family:Arial, sans-serif;
+        }
+
+        .container{
+            width: 360px;
+            padding: 25px 30px;
+            border: 1px solid #d1d1d1;
+            border-radius: 15px;
+            background: white;
+        }
+        .header{
+            text-align: center;
+            margin-bottom: 40px;
+            margin-top: 30px;
+        }
+
+        .header h1{
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .header p{
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #3a3a3a;
+            font-weight:600;
+        }
+        .kolom{
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 10px;
+            gap: 20px;
+        }
+
+        .kolom1{
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            height: 25px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            width: 180px;
+        }
+        .kolom2{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            height: 25px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            width: 180px;
+        }
+        .kolom1,
+        .kolom2{
+            display: flex;
+            justify-content: center;
+        }
+        .or-line{
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin: 25px 0;
+            color: #777;
+            font-size: 14px;
+        }
+        .or-line::before,
+        .or-line::after{
+            content: "";
+            flex: 1;
+            border-bottom: 1px solid #ccc;
+        }
+        .or-line:not(:empty)::before{
+            margin-right: 8px;
+        }
+        .or-line:not(:empty)::after{
+            margin-left: 8px;
+        }
+        .kolom-email{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-bottom: 15px;
+        }
+        .kolom-email input{
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .kolom-email label{
+            font-size: 14px;
+        }
+         .kolom-password{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+        .kolom-password input{
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .icon { 
+           position: absolute;
+           right: 12px;
+           bottom: 10px;
+           cursor: pointer;
+
+        }
+        .itu{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+        .itu span{
+            color:  #4f98f7;
+            font-weight: bold;
+        }
+        .remember{
+            display: flex;
+            justify-content: flex-start;
+            gap: 5px;
+            margin-bottom: 0px;
+            margin-top: -15px;
+        }
+        .sign {
+            width: 360px;
+            padding: 12px;
+            background-color: #1a73e8;  
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .sign:hover {
+            background-color: #1669c1;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>Sign in</h1>
+            <p>Need an account? Sign Up</p>
+        </div>
+
+        <div class="kolom">
+            <div class="kolom1">
+                <img height="20px" src="logo_ip-removebg-preview.png" alt="">
+                <span>Use Google</span>
+            </div>
+
+            <div class="kolom2">
+                <img height="16px" src="ip.png" alt="">
+                <span>Use Apple</span>
+            </div>
+        </div>
+        <div class="or-line">OR</div>
+
+        <div class="kolom-email">
+            <label>Email</label>
+            <input type="email" placeholder="email@email.com">
+        </div>
+
+         <div class="kolom-password">
+            <div class="itu">
+            <label>Password</label> 
+            <span>Forgot Password?</span>
+            </div>
+            <input type="password" placeholder="Enter Password" >
+                <i class="hgi hgi-stroke hgi-view icon"></i>
+            </input>
+        </div>
+
+         <div class="remember">
+            <input type="checkbox">
+            <h5>Remember me</h5>
+        </div>
+
+         <button class="sign">Sign In</button>
+
+    </div>
+</body>
+</html>
